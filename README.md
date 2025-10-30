@@ -1,0 +1,2 @@
+# FinsavvyProject
+Smart financial assistant
